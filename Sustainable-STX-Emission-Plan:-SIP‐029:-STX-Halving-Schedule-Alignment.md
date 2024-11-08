@@ -1,6 +1,8 @@
 Balancing Early Incentives with Long‐Term Growth
 The Stacks community is gearing up for an essential discussion on the upcoming token-emissions halving scheduled for January 2025. Token-emission halvings, a crucial aspect of Stacks' tokenomics, impact miner participation, network health, and overall token supply. Given the major upgrades in the pipeline, including Nakamoto and sBTC, it’s timely to re-examine the halving schedule and consider adjustments to support network growth. 
 
+More information: https://github.com/stacksgov/sips/pull/196#issue-2638266018
+
 ![image](https://github.com/user-attachments/assets/147262f6-823a-4d1a-be00-1108ad075b45)
 
 To aid the community in evaluating potential changes, we commissioned 7th Avenue Group, a renowned third-party expert in tokenomics, to conduct comprehensive research. Their two-part report reviews the current halving schedule, highlights potential risks, and suggests possible improvements that could be put forward in a SIP (Stacks Improvement Proposal). Key risks include reduced miner incentives and potential barriers to sBTC’s success. 
