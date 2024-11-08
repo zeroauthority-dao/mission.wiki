@@ -1,3 +1,4 @@
+Balancing Early Incentives with Long‐Term Growth
 The Stacks community is gearing up for an essential discussion on the upcoming token-emissions halving scheduled for January 2025. Token-emission halvings, a crucial aspect of Stacks' tokenomics, impact miner participation, network health, and overall token supply. Given the major upgrades in the pipeline, including Nakamoto and sBTC, it’s timely to re-examine the halving schedule and consider adjustments to support network growth. 
 
 ![image](https://github.com/user-attachments/assets/147262f6-823a-4d1a-be00-1108ad075b45)
