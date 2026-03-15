@@ -1,5 +1,7 @@
 World Chat, secured by @xmtp_ Bringing together proof of human, global payments and Mini Apps in a single, seamless experience. 
 
+https://github.com/zeroauthority-dao/platform-v2/issues/117
+
 https://x.com/xmtp_/status/1999274064243036602
 
 https://github.com/xmtp
