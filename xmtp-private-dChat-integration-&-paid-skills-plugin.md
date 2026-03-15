@@ -10,3 +10,5 @@ https://github.com/skillcrypt-alt/skill-crypt/releases/tag/v0.2.0
 
 https://x.com/skillcrypt/status/2032937581281739073
 
+xmtp private dChat integration & paid skills plugin
+
