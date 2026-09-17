@@ -1,3 +1,6 @@
+
+<img width="1536" height="1024" alt="ChatGPT Image Sep 17, 2026, 04_02_16 PM" src="https://github.com/user-attachments/assets/f30915f8-81f1-455e-8433-299305b9833c" />
+
 An interesting opportunity for **Zero Authority** is to take the *architecture idea* behind MCP and apply it to **human coordination**, rather than AI context.
 
 MCP essentially says: **“Any application can expose standardized capabilities, and any compatible client can discover and use them.”** MCP standardizes tools, resources, and prompts between applications. ([[GitHub](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/server/tools.mdx?utm_source=chatgpt.com)][1])
