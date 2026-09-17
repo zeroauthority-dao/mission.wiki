@@ -1,5 +1,5 @@
 
-<img width="1536" height="1024" alt="ChatGPT Image Sep 17, 2026, 04_06_51 PM" src="https://github.com/user-attachments/assets/f72925cb-c4a5-45a3-9038-b315df5e4e38" />
+<img width="845" height="563" alt="ChatGPT Image Sep 17, 2026, 04_06_51 PM copy" src="https://github.com/user-attachments/assets/32258732-ae2d-4767-ac8f-805cb6d59069" />
 
 
 An interesting opportunity for **Zero Authority** is to take the *architecture idea* behind MCP and apply it to **human coordination**, rather than AI context.
